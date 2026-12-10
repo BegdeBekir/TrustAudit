@@ -4,6 +4,10 @@
 
 **List every trust of the domain with what really matters about it — whether SID filtering is on, whether SID history or TGT delegation crosses it, whether partner accounts can log on anywhere, which keys protect it and whether it is still alive — plus the foreign accounts sitting in admin groups and the accounts whose SID history makes them secret admins.**
 
+![TrustAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Forest trusts: the partner's name suffixes, excluded suffixes and domains (SID, NetBIOS, enabled / disabled) are
 decoded from msDS-TrustForestTrustInfo and listed as rows.
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="995" height="438" viewBox="0 0 995 438" role="img" aria-label="trustaudit — network lab (Samba AD + services)">
+<rect width="995" height="438" rx="10" fill="#0d1117"/>
+<rect width="995" height="30" rx="10" fill="#161b22"/><rect y="20" width="995" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="497" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">trustaudit — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">trustaudit --from scan.json -u auditor -p '***' -d lab.local</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">KIND           NAME             DIRECTION  TYPE              DETAIL</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">-------------  ---------------  ---------  ----------------  ------------------------------------------------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">forest domain  lab.local                                     LAB (this domain)</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">trust          oldvendor.local  inbound    Active Directory  external trust; SID filtering n/a; selective auth on; encry…</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">trust          bigcorp.com      outbound   Active Directory  forest trust; SID filtering partial (SID history allowed); …</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">trust          partner.corp     two-way    Active Directory  external trust; SID filtering off; selective auth off; encr…</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">sid history    migrated_admin                                Domain Admins (this domain!)</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">sid history    migrated_user                                 S-1-5-21-111-222-333-1200 (from partner.corp)</tspan></text>
+<text x="20" y="251"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET          FINDING</tspan></text>
+<text x="20" y="269"><tspan fill="#484f58">--------  --------------  --------------------------------------------------------------</tspan></text>
+<text x="20" y="287"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.10:389  migrated_admin carries Domain Admins in its SID history</tspan></text>
+<text x="20" y="305"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:389  SID history accepted over the forest trust with bigcorp.com</tspan></text>
+<text x="20" y="323"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:389  TGT delegation enabled across the trust with bigcorp.com</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:389  SID filtering disabled on the external trust with partner.corp</tspan></text>
+<text x="20" y="359"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.10:389  No selective authentication on the trust with bigcorp.com</tspan></text>
+<text x="20" y="377"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.10:389  No selective authentication on the trust with partner.corp</tspan></text>
+<text x="20" y="395"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.10:389  Trust with partner.corp uses RC4 keys</tspan></text>
+<text x="20" y="413"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.10:389  1 account(s) still carry SID history</tspan></text>
+</g>
+</svg>
